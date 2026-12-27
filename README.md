@@ -1,16 +1,26 @@
-## Hi there 👋
 
-<!--
-**farahcenatus/farahcenatus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Farah Cenatus 👋
 
-Here are some ideas to get you started:
+I'm a Data Analytics student at Ivy Tech Community College with a background in Agricultural Economics and Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in using data to understand problems and help businesses make better decisions.
+
+This is where I share my projects and document my growth in data analytics.
+
+## Skills & Tools
+
+- Python
+- SQL
+- Database Management
+- Statistics
+- AWS
+- Microsoft Azure
+
+## Education
+
+- AAS in Data Analytics — Ivy Tech Community College (In Progress)
+- Agricultural Engineering — Specialization in Agricultural Economics and Development
+
+## Projects
+
+Currently building my data analytics portfolio.
